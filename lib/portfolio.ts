@@ -52,6 +52,13 @@ export const projects: Project[] = [
     tags: ["AI Agents", "Nemotron", "TypeScript", "SQL", "Docker"], pos: "28% center",
   },
   {
+    id: "magic-city", title: "Magic City Code", domain: "Education · Civic", role: "Winner · Shipt Hacks #1",
+    line: "Kids learn to code by fixing real Birmingham problems.",
+    desc: "Residents report a problem, it becomes a coding mission on a 3D map of the city, and a student's Python runs in the browser through one deterministic scoring engine. I built the backend, engine, challenges and 207 tests.",
+    img: "magic-city.jpg", gh: "https://github.com/pranayjoshi/Magic-City-Code",
+    tags: ["Python", "Pyodide", "TypeScript", "deck.gl", "Claude"], pos: "center",
+  },
+  {
     id: "physlint", title: "Physlint", domain: "Robotics", role: "Builder",
     line: "Catches broken robot-learning data before it reaches training.",
     desc: "Local checks for LeRobot and MCAP recordings, with a CI report and a stable exit code.",
@@ -106,7 +113,7 @@ export const stats: [string, string][] = [
   ["150+", "Repos shipped"],
   ["2019", "Building since"],
   ["6", "Roles · Shipt to GSoC"],
-  ["5×", "Hackathon wins"],
+  ["6×", "Hackathon wins"],
 ]
 
 export type Role = {
@@ -185,7 +192,7 @@ export const achievements: [string, string][] = [
   ["Google Code-in Winner", "Open Source · Global"],
   ["ACM ICPC Finalist", "Competitive Programming"],
   ["4× President's List", "University Honors & Emerging Scholar"],
-  ["5× Hackathon Winner", "MindBeats · Lifeline · more"],
+  ["6× Hackathon Winner", "Shipt Hacks #1 · MindBeats · more"],
 ]
 
 export const skills: string[][] = [
