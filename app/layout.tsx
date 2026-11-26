@@ -2,6 +2,7 @@ import type React from "react"
 import type { Metadata, Viewport } from "next"
 import { Hanken_Grotesk, JetBrains_Mono } from "next/font/google"
 import "./globals.css"
+import Script from "next/script"
 import { ThemeProvider } from "@/components/theme-provider"
 
 const hanken = Hanken_Grotesk({ subsets: ["latin"], weight: ["500", "700", "800"], variable: "--font-hanken" })
@@ -32,6 +33,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} storageKey="pj-theme" disableTransitionOnChange>
           {children}
         </ThemeProvider>
+        <Script id="ms-clarity" strategy="afterInteractive">{`
+          (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window, document, "clarity", "script", "zjlfe6prln");
+        `}</Script>
       </body>
     </html>
   )
