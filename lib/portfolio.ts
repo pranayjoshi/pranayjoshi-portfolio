@@ -112,7 +112,7 @@ export const projects: Project[] = [
 export const stats: [string, string][] = [
   ["150+", "Repos shipped"],
   ["2019", "Building since"],
-  ["6", "Roles · Shipt to GSoC"],
+  ["7", "Roles · WorldEngine to GSoC"],
   ["6×", "Hackathon wins"],
 ]
 
@@ -124,12 +124,23 @@ export type Role = {
   location: string
   period: string
   current?: boolean
+  upcoming?: boolean
   // [verb, headline, metric?, one-line detail?]
   impacts: [string, string, string?, string?][]
   stack: string[]
 }
 
 export const experience: Role[] = [
+  {
+    logo: "worldengine.png", company: "WorldEngine AI", title: "Forward Deployed Engineer", subtitle: "Physical AGI · Robotics Data",
+    location: "Santa Clara, CA", period: "Starting Jun 2027", upcoming: true,
+    impacts: [
+      ["Focus", "Robotics Data Pipelines", undefined, "Building and operating the pipelines that deliver robot data to customers."],
+      ["Focus", "Data Quality Validation", undefined, "Catching bad robot data before it reaches training."],
+      ["Focus", "Customer Deployments", undefined, "Working directly with customers on their robotics data."],
+    ],
+    stack: ["Python", "Robotics Data", "Data Pipelines", "Validation"],
+  },
   {
     logo: "shipt.svg", company: "Shipt", title: "AI Software Engineer Intern", subtitle: "Marketplace · Search · Payments",
     location: "Birmingham, AL", period: "Jun 2026 — Aug 2026",

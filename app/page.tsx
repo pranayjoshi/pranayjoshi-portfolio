@@ -65,8 +65,8 @@ function Experience() {
       <span className="xp-line"><i /></span>
       {experience.map((x) => (
         <article className="xp-row" data-r key={`${x.company}-${x.period}`}>
-          <span className={`xp-dot${x.current ? " now" : ""}`} />
-          <div className="xp-when"><span>{x.period}</span>{x.location}{x.current && <em>Current</em>}</div>
+          <span className={`xp-dot${x.current || x.upcoming ? " now" : ""}`} />
+          <div className="xp-when"><span>{x.period}</span>{x.location}{x.current && <em>Current</em>}{x.upcoming && <em>Incoming</em>}</div>
           <div className="xp-who">
             <span className="logo"><img src={LOGO + x.logo} alt="" loading="lazy" /></span>
             <div>
@@ -172,7 +172,7 @@ export default function Home() {
           <ProjectDeck />
         </section>
         <section className="sec" id="experience">
-          <SectionHead n="02" label="Experience" title="Where I’ve shipped." note={`${experience.length} roles · 2021 — 2026`} />
+          <SectionHead n="02" label="Experience" title="Where I’ve shipped." note={`${experience.length} roles · 2021 — 2027`} />
           <Experience />
         </section>
         <section className="sec" id="about">
