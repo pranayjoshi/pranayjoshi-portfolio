@@ -1,12 +1,13 @@
 import type React from "react"
 import type { Metadata, Viewport } from "next"
-import { Hanken_Grotesk, JetBrains_Mono } from "next/font/google"
+import localFont from "next/font/local"
 import "./globals.css"
 import Script from "next/script"
 import { ThemeProvider } from "@/components/theme-provider"
 
-const hanken = Hanken_Grotesk({ subsets: ["latin"], weight: ["500", "700", "800"], variable: "--font-hanken" })
-const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-mono" })
+// Bundled so builds never depend on fetching from Google Fonts.
+const hanken = localFont({ src: "./fonts/hanken.woff2", weight: "500 800", variable: "--font-hanken", display: "swap" })
+const mono = localFont({ src: "./fonts/jetbrains-mono.woff2", weight: "400 600", variable: "--font-mono", display: "swap" })
 
 const description = "Physical AI, AI safety, BCI and backend. I build the software behind machines that sense and move, and the checks that keep them safe."
 
