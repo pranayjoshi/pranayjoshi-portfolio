@@ -37,6 +37,13 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "halo", title: "Halo Competition", domain: "AI Safety · Post-training", role: "$20K · 2nd of 1,011 · 1st Meta track",
+    line: "Trained a 30B model to ignore prompt injection.",
+    desc: "One DPO LoRA adapter for Meta's Muse Glimmer 30B, trained solo on 1,953 self-built pairs. AgentDojo hijacks fell 6x (71 to 11 of 949), BFCL tool calling rose from 71.6% to 89.7%, and general ability held. Halo Competition, 1,011 teams from 63 countries.",
+    img: "halo.jpg", url: "https://huggingface.co/spaces/pranayjoshi/halo-glimmer-writeup", gh: "https://github.com/pranayjoshi/halo",
+    tags: ["DPO", "LoRA", "AgentDojo", "BFCL", "vLLM", "H200"], pos: "center top",
+  },
+  {
     id: "armed", title: "Armed", domain: "Robotics · EMG", role: "Meta AI Hackathon · Featured",
     line: "A third robot arm that autocompletes you.",
     desc: "It watches the desk, proposes what you need next, and moves on a forearm twitch. A brace freezes it with no model in the loop.",
@@ -113,7 +120,7 @@ export const stats: [string, string][] = [
   ["150+", "Repos shipped"],
   ["2019", "Building since"],
   ["7", "Roles · WorldEngine to GSoC"],
-  ["6×", "Hackathon wins"],
+  ["7×", "Hackathon wins"],
 ]
 
 export type Role = {
@@ -203,7 +210,7 @@ export const achievements: [string, string][] = [
   ["Google Code-in Winner", "Open Source · Global"],
   ["ACM ICPC Finalist", "Competitive Programming"],
   ["4× President's List", "University Honors & Emerging Scholar"],
-  ["6× Hackathon Winner", "Shipt Hacks #1 · MindBeats · more"],
+  ["7× Hackathon Winner", "Halo 2nd of 1,011 · Shipt Hacks #1 · more"],
 ]
 
 export const skills: string[][] = [
